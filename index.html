@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <title>LiveGreen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+    <h1>LiveGreen</h1>
+
+<!-- The hamburger button, similar to the button to go back to the top of the page, you either have to be on mobile or be very zoomed in to see the option for it-->
+<button class="hamburger" id="hamburger">☰</button>
+
+<!-- Navigation for the entire websiite, it includes the home page, about page, and contact section-->
+<nav>
+    <ul class="nav-list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="About Section.html">About</a></li>
+    <li><a href="Contact Section.html">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- you have the main card on the page here -->
+<main>
+
+<section class="hero">
+<article class="card">
+    <h2>All your daily vitamins in one convenient place</h2>
+    <p>Each bar contains the daily vitamins and nutrients you need in one place!</p>
+</article>
+</section>
+
+<!-- These are cards that fall under the main card and are quick quips about the bars, written in the javascript section but contained here-->
+<section class="features-grid" id="productContainer">
+</section>
+
+</main>
+
+<!-- Here is an image of nutrional bars below the rest of the content on the page-->
+
+<!-- I wanted to include an image somewhere on my website but was having trouble with figuring out sizing for it, in the CSS section I got ChatGpt to help with the sizing and centering of the image-->
+<section class="center-image">
+    <h2>Our Product</h2>
+    <div class="center-image">
+    <img src="https://tastesbetterfromscratch.com/wp-content/uploads/2022/03/Protein-Bars-High-Res-9-scaled.jpg" alt="LiveGreen nutrition bar">
+    </div>
+</section>
+
+<footer class="site-footer">
+    <p>&copy; 2026 LiveGreen</p>
+</footer>
+
+<!-- Button that can be used to go back to the top, if you are using a computer you may have to zoom in a lot for this to work... but on mobile or if you are zoomed in enough it will work! -->
+<button id="topBtn">Top</button>
+
+<!-- Code so external javascript can be accessed -->
+<script src="script.js"></script>
+
+    </body>
+</html>
